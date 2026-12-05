@@ -328,7 +328,7 @@ function withCheckoutOrder(payment: { id: string; status: string; provider_order
     operation: 'checkout_config_response',
     httpStatus: 200,
   })
-  return { paymentAttemptId: payment.id, enrolmentReference: reference, orderId: payment.provider_order_id, keyId: checkoutKeyId, amount: payment.amount_paise, currency: payment.currency, name: 'Radix Minds', description: '75-Day Board Bootcamp', status: payment.status }
+  return { paymentAttemptId: payment.id, enrolmentReference: reference, orderId: payment.provider_order_id, keyId: checkoutKeyId, amount: payment.amount_paise, currency: payment.currency, name: 'Radix Minds', description: '55-Day Board Bootcamp', status: payment.status }
 }
 
 app.post('/api/v1/enrolments/:reference/payment-orders', csrfOriginGuard, requireTrustedClientIp, checkoutLimiter, async (req, res) => {
@@ -670,7 +670,7 @@ app.post('/api/v1/admin/enrolments/:id/whatsapp-draft', requireAdmin, csrfOrigin
   }))
   if (!student || !payment || !paymentIsEligible) return fail(res,409,'PAYMENT_NOT_VERIFIED','A captured payment matching this admission is required before preparing a confirmation.')
   try {
-    const draft = buildWhatsAppConfirmationDraft({ studentName:student.full_name, studentMobile:enrolment.whatsapp_mobile_e164 ?? student.mobile_e164, admissionReference:enrolment.public_reference, programName:(enrolment.program_snapshot as {name?:string} | null)?.name ?? '75-Day Board Bootcamp', subjects:Array.isArray(enrolment.subjects_snapshot) ? enrolment.subjects_snapshot.map(String) : [], amountPaise:Number(payment.amount_paise), paymentReference:payment.provider_payment_id, supportPhone:config.WHATSAPP_PHONE })
+    const draft = buildWhatsAppConfirmationDraft({ studentName:student.full_name, studentMobile:enrolment.whatsapp_mobile_e164 ?? student.mobile_e164, admissionReference:enrolment.public_reference, programName:(enrolment.program_snapshot as {name?:string} | null)?.name ?? '55-Day Board Bootcamp', subjects:Array.isArray(enrolment.subjects_snapshot) ? enrolment.subjects_snapshot.map(String) : [], amountPaise:Number(payment.amount_paise), paymentReference:payment.provider_payment_id, supportPhone:config.WHATSAPP_PHONE })
     return res.json({ ready:true, sent:false, notice:'Draft prepared. Review and send it manually in WhatsApp.', ...draft })
   } catch {
     return fail(res,422,'WHATSAPP_DRAFT_INVALID','The saved student contact number is not valid for WhatsApp.')

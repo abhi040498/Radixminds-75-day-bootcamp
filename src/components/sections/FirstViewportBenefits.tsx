@@ -1,7 +1,7 @@
 import { Clock3, Monitor, ShieldCheck, Target, UsersRound } from 'lucide-react'
 
 const benefits = [
-  { Icon: Target, label: 'Clear 75-Day Roadmap' },
+  { Icon: Target, label: 'Clear 55-Day Roadmap' },
   { Icon: Clock3, label: '300 Hours of Learning' },
   { Icon: Monitor, label: 'Online | Hybrid | Offline' },
   { Icon: UsersRound, label: 'Structured & Comprehensive' },

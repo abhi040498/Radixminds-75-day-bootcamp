@@ -1,4 +1,4 @@
-# Development Roadmap — Radix Minds 75-Day Board Bootcamp
+# Development Roadmap — Radix Minds 55-Day Board Bootcamp
 
 **Status:** Proposed sequence; effort and calendar dates to be estimated after approval.  
 **Gate:** No implementation begins until the product/architecture draft is approved.

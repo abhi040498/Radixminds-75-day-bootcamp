@@ -1,4 +1,4 @@
-# Radix Minds 75-Day Board Bootcamp — Product Requirements
+# Radix Minds 55-Day Board Bootcamp — Product Requirements
 
 **Status:** Draft for approval  
 **Scope:** Public marketing, enrolment, payment, confirmation, and a limited admin console. This is not an LMS.  
@@ -6,7 +6,7 @@
 
 ## 1. Product summary
 
-Create a mobile-first website that helps students and parents in India understand the 75-Day Board Bootcamp, compare the Class 10 and Class 12 programs, and complete a trustworthy online enrolment. The website explains the preparation approach and offer, collects the minimum information needed to enrol and communicate with the student, accepts payment through Razorpay, and confirms paid enrolment. Academic delivery and follow-up are handled by the Radix Minds team using WhatsApp, Telegram, and offline/online methods outside this website.
+Create a mobile-first website that helps students and parents in India understand the 55-Day Board Bootcamp, compare the Class 10 and Class 12 programs, and complete a trustworthy online enrolment. The website explains the preparation approach and offer, collects the minimum information needed to enrol and communicate with the student, accepts payment through Razorpay, and confirms paid enrolment. Academic delivery and follow-up are handled by the Radix Minds team using WhatsApp, Telegram, and offline/online methods outside this website.
 
 ### Goals
 
@@ -25,7 +25,7 @@ No student learning dashboard, lecture/video or notes portal, online classroom, 
 
 | Audience | Need | Product response |
 |---|---|---|
-| Class 10 student | Know what to study and feel prepared to take the next step | Clear subjects, 75-day framing, preparation features, focused CTA |
+| Class 10 student | Know what to study and feel prepared to take the next step | Clear subjects, 55-day framing, preparation features, focused CTA |
 | Class 12 student | Confirm the correct stream/subject combination and preparation coverage | Program-specific page and required Mathematics/Biology selection |
 | Parent/guardian | Assess credibility, price, payment safety, and what happens after payment | Transparent program and terms, contact details, secure payment, confirmation and support path |
 | Bootcamp staff/admin | Keep active offer/program details accurate and reconcile enrolments | Authenticated, auditable admin operations for settings and enrolment/payment status |
@@ -34,11 +34,11 @@ No student learning dashboard, lecture/video or notes portal, online classroom, 
 
 ### Confirmed by the project brief
 
-- Brand/program: **Radix Minds 75-Day Board Bootcamp**; positioning: **Now in Bokaro**.
-- Campaign: **75 DAYS. ONE FOCUSED MISSION.** Supporting line: **Be prepared. Be confident. Be board-ready.**
+- Brand/program: **Radix Minds 55-Day Board Bootcamp**; positioning: **Now in Bokaro**.
+- Campaign: **55 DAYS. ONE FOCUSED MISSION.** Supporting line: **Be prepared. Be confident. Be board-ready.**
 - Promotional message: **100% Rigorous Preparation + 100% Practice & Mock Tests = 200% Exam Ready**. This is campaign language, not a literal academic outcome guarantee.
-- Class 10: 75 days; Mathematics, Science, Social Science, English; program fee ₹2,499.
-- Class 12: 75 days; Physics, Chemistry, Mathematics **or** Biology; program fee ₹3,499.
+- Class 10: 55 days; Mathematics, Science, Social Science, English; program fee ₹2,499.
+- Class 12: 55 days; Physics, Chemistry, Mathematics **or** Biology; program fee ₹3,499.
 - Program features as supplied: last-minute board preparation; structured comprehensive lectures; professional and experienced teachers; high-scoring preparation strategy; topic-wise and complete-subject mock tests; study/revision notes; online and offline testing options; final examination preparation. Class 12 wording also includes subject-wise preparation.
 - Display an **80% OFF** offer. Do not invent original MRP. Original price, discounted price, discount percentage, and validity need configuration.
 - Online payment provider: Razorpay. Backend: Express/TypeScript REST; Supabase PostgreSQL. Manual deployment to Hostinger-compatible Node.js hosting.
@@ -99,11 +99,11 @@ Header navigation should stay concise: Programs and Contact; primary CTA “Enro
 ## 6. Homepage section structure
 
 1. **Header:** wordmark, compact navigation, clear enrolment CTA; accessible mobile menu.
-2. **Hero:** “Now in Bokaro”; campaign headline; supporting line; primary “Explore Programs”/“Enrol Now” CTA and secondary “See the 75-day plan”; concise visual direction that feels academic and energetic.
+2. **Hero:** “Now in Bokaro”; campaign headline; supporting line; primary “Explore Programs”/“Enrol Now” CTA and secondary “See the 55-day plan”; concise visual direction that feels academic and energetic.
 3. **Program selector:** two comparison cards, duration, subjects, confirmed program fee, and links to details. Class 12 requires Mathematics or Biology selection at enrolment.
 4. **Trust and promise:** explain who the bootcamp is for and what the site/program includes. Only verified operational facts; no fabricated numbers or reviews.
 5. **Preparation system:** structured lectures, topic-wise practice, full-subject mock tests, revision notes, online/offline test options, final preparation. Avoid suggesting all options are guaranteed for every batch until delivery details are approved.
-6. **75-day roadmap preview:** three illustrative phases (foundation/revision, topic practice, full mocks/final readiness) as a proposed content framework, clearly reviewed by the academic owner before publishing; no invented day-by-day timetable.
+6. **55-day roadmap preview:** three illustrative phases (foundation/revision, topic practice, full mocks/final readiness) as a proposed content framework, clearly reviewed by the academic owner before publishing; no invented day-by-day timetable.
 7. **Campaign equation:** “100% Rigorous Preparation + 100% Practice & Mock Tests = 200% Exam Ready,” with adjacent clarification that it is motivational campaign messaging, not a result guarantee.
 8. **Fees and offer:** program fee and configured offer; 80% OFF only when configured/approved; visible offer terms and validity when supplied.
 9. **Who it suits / what happens next:** intended class groups, enrolment → payment verification → personal communication by team on approved channel. Do not promise a response SLA unless set.
@@ -115,7 +115,7 @@ Header navigation should stay concise: Programs and Contact; primary CTA “Enro
 
 ### Programs index (`/programs`)
 
-- Intro to the 75-day format and audience.
+- Intro to the 55-day format and audience.
 - Side-by-side Class 10/Class 12 cards with subjects, duration, confirmed fee, features summary.
 - Comparison accessibility on narrow screens (stacked cards, no horizontal overflow).
 - CTA per program and note that detailed logistics are shared/confirmed by staff if not yet configured.
@@ -125,7 +125,7 @@ Header navigation should stay concise: Programs and Contact; primary CTA “Enro
 - Class-specific hero and CTA.
 - Four subject tiles: Mathematics, Science, Social Science, English.
 - Preparation feature list supplied in brief.
-- 75-day approach/assessment section; distinguish program features from confirmed calendar/timetable.
+- 55-day approach/assessment section; distinguish program features from confirmed calendar/timetable.
 - Fee/offer component and FAQs.
 - CTA starts Class 10 registration.
 
@@ -134,7 +134,7 @@ Header navigation should stay concise: Programs and Contact; primary CTA “Enro
 - Class-specific hero and CTA.
 - Physics and Chemistry plus clear Mathematics **or** Biology choice.
 - Subject-wise preparation and supplied features.
-- 75-day approach, fee/offer, FAQs, enrol CTA.
+- 55-day approach, fee/offer, FAQs, enrol CTA.
 - Explain stream/subject selection where appropriate without collecting unnecessary academic information.
 
 ### Approach (`/approach`)
@@ -145,7 +145,7 @@ Header navigation should stay concise: Programs and Contact; primary CTA “Enro
 
 ### Preparation roadmap
 
-- Present the 75-day framework within the homepage and individual program pages.
+- Present the 55-day framework within the homepage and individual program pages.
 - Use phase labels only after academic review; do not invent dates, class hours, or lesson sequence.
 - Explain how practice and mock tests build through the program.
 

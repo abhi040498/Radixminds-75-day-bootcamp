@@ -1,6 +1,6 @@
 export const campaign = {
   brand: 'Radix Minds',
-  programName: '75-Day Board Bootcamp',
+  programName: '55-Day Board Bootcamp',
   location: 'Bokaro',
   businessAddress: 'Bokaro, Jharkhand – 829301',
   batchCapacity: 30,
@@ -18,7 +18,7 @@ export const campaign = {
       fallbackFeePaise: 249900,
       fallbackStandardFeePaise: 1249500,
       fallbackDiscountPercent: 80,
-      durationDays: 75,
+      durationDays: 55,
     },
     {
       code: 'class-12',
@@ -27,7 +27,7 @@ export const campaign = {
       fallbackFeePaise: 349900,
       fallbackStandardFeePaise: 1749500,
       fallbackDiscountPercent: 80,
-      durationDays: 75,
+      durationDays: 55,
     },
   ],
   smartMethod: [
@@ -35,7 +35,7 @@ export const campaign = {
     { letter: 'M', title: 'Measurable', description: 'Regular assessments and progress checks.' },
     { letter: 'A', title: 'Achievable', description: 'Focused learning targets.' },
     { letter: 'R', title: 'Relevant', description: 'Board-oriented preparation.' },
-    { letter: 'T', title: 'Time-bound', description: 'A defined 75-day roadmap.' },
+    { letter: 'T', title: 'Time-bound', description: 'A defined 55-day roadmap.' },
   ],
   roadmap: [
     { phase: 'Phase 1', title: 'Diagnostic Assessment & Planning', note: 'Understand the starting point and set priorities.', tone: 'phase-blue' },

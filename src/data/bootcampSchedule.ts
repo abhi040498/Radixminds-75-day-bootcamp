@@ -1,8 +1,8 @@
 export type ProgramCode = 'class-10' | 'class-12'
 
 export const bootcampDates = {
-  start: '30 November 2026',
-  completion: '12 February 2027',
+  start: '18 December 2026',
+  completion: '10 February 2027',
 } as const
 
 export const timetable = {
@@ -35,8 +35,8 @@ export const deliveryOptions = {
   hybrid: {
     label: 'Hybrid — Flexible Online + Classroom Learning',
     title: 'Hybrid learning experience',
-    schedulePlaceholder: 'Starts 30 November 2026, on the same published timetable as Online and Offline. Classroom participation details are coordinated by Radix Minds.',
-    detail: 'A flexible way to participate in the same 75-day academic program. Subjects, timetable, lessons, materials, practice, assessments, revision and doubt-clearing support remain consistent across all three modes.',
+    schedulePlaceholder: 'Starts 18 December 2026, on the same published timetable as Online and Offline. Classroom participation details are coordinated by Radix Minds.',
+    detail: 'A flexible way to participate in the same 55-day academic program. Subjects, timetable, lessons, materials, practice, assessments, revision and doubt-clearing support remain consistent across all three modes.',
     features: ['Same subjects and academic plan', 'Same published timetable and assessments', 'Online and classroom participation'],
   },
   offline: {

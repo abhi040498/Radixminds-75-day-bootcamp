@@ -15,7 +15,7 @@ export function LearningModesOverview() {
   const { programs, loading, error, retry } = useProgramCatalog()
   return <section className="home-modes-section section-pad" id="learning-modes" aria-label="Choose a learning mode">
     <div className="page-wrap">
-      <div className="home-modes-heading"><SectionHeading eyebrow="THREE WAYS TO LEARN" title="Your learning style. Your choice." intro="Choose how you participate in a consistent 75-day academic programme." /></div>
+      <div className="home-modes-heading"><SectionHeading eyebrow="THREE WAYS TO LEARN" title="Your learning style. Your choice." intro="Choose how you participate in a consistent 55-day academic programme." /></div>
       <div className="home-modes-grid">{modes.map(({ mode, description, Icon }) => {
         const available = programs.some(program => program.modes.some(item => item.mode === mode))
         return <article className={`home-mode-card home-mode-${mode}${!available && !loading ? ' is-unavailable' : ''}`} key={mode}>

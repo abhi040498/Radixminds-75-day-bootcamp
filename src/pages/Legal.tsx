@@ -9,7 +9,7 @@ type PolicyKind = 'terms' | 'privacy' | 'refund'
 const policies: Record<PolicyKind, { title: string; description: string; text: string }> = {
   terms: {
     title: 'Terms and Conditions',
-    description: 'Terms for participation in the Radix Minds 75-Day Board Preparation Bootcamp.',
+    description: 'Terms for participation in the Radix Minds 55-Day Board Preparation Bootcamp.',
     text: termsText,
   },
   privacy: {
@@ -87,7 +87,7 @@ export function LegalPage({ kind }: { kind: PolicyKind }) {
   const policy = policies[kind]
 
   useEffect(() => {
-    document.title = `${policy.title} | Radix Minds 75-Day Board Bootcamp`
+    document.title = `${policy.title} | Radix Minds 55-Day Board Bootcamp`
     const description = document.head.querySelector<HTMLMetaElement>('meta[name="description"]')
     if (description) description.content = policy.description
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')

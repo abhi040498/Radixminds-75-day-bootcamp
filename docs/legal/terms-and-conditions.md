@@ -4,7 +4,7 @@
 
 Welcome to Radix Minds.
 
-These Terms & Conditions govern enrolment in and participation in the Radix Minds 75-Day Board Preparation Bootcamp ("Program"), offered through our website and associated learning platforms.
+These Terms & Conditions govern enrolment in and participation in the Radix Minds 55-Day Board Preparation Bootcamp ("Program"), offered through our website and associated learning platforms.
 
 The Program accepts students below 18 years of age and students aged 18 years and above.
 
@@ -24,7 +24,7 @@ Radix Minds offers structured board-examination preparation programs.
 - PCM: Physics, Chemistry and Mathematics.
 - PCB: Physics, Chemistry and Biology.
 
-The Program is structured over 75 days and includes teaching, revision, practice, doubt-clearing and mock-test activities as described on the relevant program page.
+The Program is structured over 55 days and includes teaching, revision, practice, doubt-clearing and mock-test activities as described on the relevant program page.
 
 The program details, published timetable and enrolment confirmation form part of the student's program information.
 
@@ -44,9 +44,11 @@ Access instructions and applicable participation arrangements will be communicat
 
 ## 4. Program Duration and Schedule
 
-The advertised duration is 75 days.
+The advertised duration is 55 days.
 
-The scheduled start date is 30 November 2026.
+The scheduled start date is 18 December 2026.
+
+The scheduled completion date is 10 February 2027.
 
 The batch timetable, session instructions, classroom location and online access information will be communicated through official channels.
 
