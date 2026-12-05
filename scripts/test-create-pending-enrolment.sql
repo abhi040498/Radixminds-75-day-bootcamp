@@ -85,8 +85,8 @@ begin
         'terms_accepted', true,
         'privacy_consent', true,
         'refund_policy_accepted', true,
-        'terms_policy_version', '2026-11-10',
-        'privacy_policy_version', '2026-11-10',
+        'terms_policy_version', '2026-12-05',
+        'privacy_policy_version', '2026-11-14',
         'refund_policy_version', '2026-11-10',
         'whatsapp_updates_consent', v_case.mode = 'online',
         'whatsapp_mobile_e164', v_whatsapp_mobile,
@@ -103,8 +103,8 @@ begin
          or v_saved.learning_mode <> v_case.mode
          or v_saved.status <> 'pending_payment'
          or v_saved.student_id <> v_result.student_id
-         or v_saved.terms_policy_version <> '2026-11-10'
-         or v_saved.privacy_policy_version <> '2026-11-10'
+         or v_saved.terms_policy_version <> '2026-12-05'
+         or v_saved.privacy_policy_version <> '2026-11-14'
          or v_saved.refund_policy_version <> '2026-11-10'
          or (v_case.mode = 'online' and (v_saved.whatsapp_updates_consent_at is null or v_saved.whatsapp_mobile_e164 <> v_whatsapp_mobile))
          or (v_case.mode <> 'online' and v_saved.whatsapp_updates_consent_at is not null)
@@ -113,6 +113,9 @@ begin
          or v_saved.refund_policy_accepted_at is null
          or (v_saved.pricing_snapshot->>'payable_paise')::bigint <> v_case.program_fee_paise then
         raise exception 'Pending enrolment, relationship, policy or fee snapshot assertion failed';
+      end if;
+      if v_case.duration_days <> 55 then
+        raise exception 'Configured programme duration does not match the approved 55-day duration';
       end if;
       if v_case.program_fee_paise <> (case when v_case.program_code = 'class-10' then 249900 else 349900 end) then
         raise exception 'Configured fee does not match the approved programme fee';
@@ -177,7 +180,7 @@ begin
       'full_name', 'Synthetic Invalid Programme', 'mobile_e164', v_mobile, 'email', v_email,
       'program_id', gen_random_uuid(), 'board', 'CBSE', 'school_name', 'Synthetic Test School',
       'learning_mode', 'online', 'terms_accepted', true, 'privacy_consent', true, 'refund_policy_accepted', true,
-      'terms_policy_version', '2026-11-10', 'privacy_policy_version', '2026-11-10', 'refund_policy_version', '2026-11-10',
+      'terms_policy_version', '2026-12-05', 'privacy_policy_version', '2026-11-14', 'refund_policy_version', '2026-11-10',
       'program_snapshot', '{}'::jsonb, 'subjects_snapshot', '[]'::jsonb, 'pricing_snapshot', '{}'::jsonb,
       'status_token_hash', repeat('f', 64)
     );
@@ -209,7 +212,7 @@ begin
       'full_name', 'Synthetic Invalid Mode', 'mobile_e164', v_mobile, 'email', v_email,
       'program_id', v_program_id, 'board', 'CBSE', 'school_name', 'Synthetic Test School',
       'learning_mode', 'unsupported-mode', 'terms_accepted', true, 'privacy_consent', true, 'refund_policy_accepted', true,
-      'terms_policy_version', '2026-11-10', 'privacy_policy_version', '2026-11-10', 'refund_policy_version', '2026-11-10',
+      'terms_policy_version', '2026-12-05', 'privacy_policy_version', '2026-11-14', 'refund_policy_version', '2026-11-10',
       'program_snapshot', '{}'::jsonb, 'subjects_snapshot', '[]'::jsonb, 'pricing_snapshot', '{}'::jsonb,
       'status_token_hash', repeat('g', 64)
     );
@@ -233,7 +236,7 @@ begin
     v_payload := jsonb_build_object(
       'idempotency_key', v_key, 'public_reference', 'STEP28-' || replace(v_key::text, '-', ''),
       'privacy_consent', true, 'refund_policy_accepted', true,
-      'terms_policy_version', '2026-11-10', 'privacy_policy_version', '2026-11-10', 'refund_policy_version', '2026-11-10'
+      'terms_policy_version', '2026-12-05', 'privacy_policy_version', '2026-11-14', 'refund_policy_version', '2026-11-10'
     );
     begin
       perform * from public.create_pending_enrolment(v_payload);

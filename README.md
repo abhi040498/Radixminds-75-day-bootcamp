@@ -1,4 +1,4 @@
-# Radix Minds 75-Day Board Bootcamp
+# Radix Minds 55-Day Board Bootcamp
 
 Existing React/Vite frontend and Express API, deployed through Netlify static hosting and Netlify Functions, with Supabase for application data and Razorpay integration kept behind server-side gates.
 

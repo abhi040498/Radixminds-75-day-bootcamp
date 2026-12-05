@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ArrowRight, Blend, BookOpenCheck, Check, CircleAlert, MonitorPlay, School } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { deliveryOptions, type LearningMode, type ProgramCode } from '../data/bootcampSchedule'
+import { bootcampDates, deliveryOptions, type LearningMode, type ProgramCode } from '../data/bootcampSchedule'
 import type { PublicProgram } from '../lib/enrolmentApi'
 
 const modeDetails: Record<LearningMode, { icon: typeof MonitorPlay; description: string; features: readonly string[] }> = {
@@ -21,7 +21,7 @@ export function ProgramEnrollmentOptions({ programCode, program, onRetry }: { pr
   if (selectedModeAvailable) query.set('mode', mode)
 
   return <section className="program-enrollment-options" aria-labelledby={`${programCode}-delivery-title`}>
-    <div className="program-options-heading"><span className="public-card-eyebrow">THREE EQUAL WAYS TO PARTICIPATE</span><h2 id={`${programCode}-delivery-title`}>Choose how you’ll join the same program.</h2><p>Online, Hybrid and Offline follow the same 75-day academic plan, subjects, published timetable, materials, assessments, revision and doubt-clearing support. Hybrid begins 30 November 2026 alongside the other modes; the classroom participation logistics are coordinated by Radix Minds.</p></div>
+    <div className="program-options-heading"><span className="public-card-eyebrow">THREE EQUAL WAYS TO PARTICIPATE</span><h2 id={`${programCode}-delivery-title`}>Choose how you’ll join the same program.</h2><p>Online, Hybrid and Offline follow the same 55-day academic plan, subjects, published timetable, materials, assessments, revision and doubt-clearing support. Hybrid begins {bootcampDates.start} alongside the other modes; the classroom participation logistics are coordinated by Radix Minds.</p></div>
     {programCode === 'class-12' && <fieldset className="pathway-select-fieldset"><legend>First, choose your Class 12 pathway</legend><div className="pathway-select-options">{(['Mathematics', 'Biology'] as const).map(subject => <button type="button" className={pathway === subject ? 'is-selected' : ''} aria-pressed={pathway === subject} onClick={() => setPathway(subject)} key={subject}><span>{pathway === subject && <Check size={15} />}</span><b>{subject === 'Mathematics' ? 'PCM' : 'PCB'}</b><small>Physics + Chemistry + {subject}</small></button>)}</div></fieldset>}
     <div className="delivery-option-grid">{(['online', 'hybrid', 'offline'] as const).map(option => {
       const Icon = modeDetails[option].icon

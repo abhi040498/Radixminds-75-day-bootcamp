@@ -1,6 +1,7 @@
 import { ArrowRight, BookOpen, CalendarDays, ClipboardCheck, Clock3, GraduationCap, Layers, Phone, Rocket, Target } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { StudyIllustration } from '../StudyIllustration'
+import { bootcampDates } from '../../data/bootcampSchedule'
 
 const heroPoints = [
   { Icon: BookOpen, first: 'Structured', second: 'Classes' },
@@ -14,7 +15,7 @@ export function Hero() {
     <div className="hero-grain" />
     <div className="hero-inner page-wrap">
       <div className="hero-copy">
-        <p className="hero-location"><CalendarDays size={19} aria-hidden="true" /> RADIX MINDS | 75-DAY BOARD BOOTCAMP</p>
+        <p className="hero-location"><CalendarDays size={19} aria-hidden="true" /> RADIX MINDS | 55-DAY BOARD BOOTCAMP · STARTS {bootcampDates.start.toUpperCase()}</p>
         <h1 className="home-hero-title"><span>From Exam Pressure to</span><span>Exam-Ready Confidence.</span></h1>
         <p className="hero-subtitle">Let’s Turn Your Preparation Into Result.</p>
         <p className="hero-description">Whether you need to strengthen your concepts, complete your syllabus, improve your answer-writing skills or become more confident before the examination, we provide a structured preparation journey to help you move forward.</p>
@@ -30,7 +31,7 @@ export function Hero() {
         <div className="hero-quick-facts" aria-label="Programs and guided learning">
           <div><GraduationCap aria-hidden="true" /><strong>Class 10</strong></div>
           <div><GraduationCap aria-hidden="true" /><strong>Class 12</strong></div>
-          <div><CalendarDays aria-hidden="true" /><strong>75</strong><span>Days</span></div>
+          <div><CalendarDays aria-hidden="true" /><strong>55</strong><span>Days</span></div>
           <div><Clock3 aria-hidden="true" /><strong>300</strong><span>Hours</span></div>
         </div>
       </div>

@@ -7,7 +7,7 @@ const challenges = [
   { Icon: Lightbulb, concern: 'Some concepts still feel unclear', response: 'Comprehensive lessons and guided explanations help revisit the ideas that need attention.' },
   { Icon: NotebookPen, concern: 'There has not been enough practice', response: 'Topic-wise questions and mock tests bring regular practice into the routine.' },
   { Icon: RefreshCw, concern: 'Earlier topics are getting harder to recall', response: 'Revision resources and repeated practice support a steadier review habit.' },
-  { Icon: TimerReset, concern: 'It is difficult to plan study time', response: 'A defined 75-day timetable gives preparation a clearer rhythm.' },
+  { Icon: TimerReset, concern: 'It is difficult to plan study time', response: 'A defined 55-day timetable gives preparation a clearer rhythm.' },
 ]
 
 export function StudentChallenges() {
@@ -35,7 +35,7 @@ export function PreparationSystem() {
       <SectionHeading eyebrow="THE RADIX MINDS PREPARATION SYSTEM" title="Not just more classes. A complete preparation system." titleId="home-system-title" intro="Learning, practice, assessment and revision work together throughout the program." />
       <ol className="home-system-grid">{pillars.map(({ Icon, number, title, text }) => <li className="home-system-pillar" key={number}>
         <span className="home-system-number">{number}</span><span className="home-system-icon"><Icon size={23} strokeWidth={1.7} /></span>
-        <h3>{title}</h3><p>{text}</p><span className="home-system-link"><Check size={14} /> Part of the 75-day plan</span>
+        <h3>{title}</h3><p>{text}</p><span className="home-system-link"><Check size={14} /> Part of the 55-day plan</span>
       </li>)}</ol>
       <div className="home-system-loop"><Waypoints size={17} /><span>Learn</span><i /><span>Practise</span><i /><span>Review</span><i /><span>Return stronger</span></div>
     </div>
@@ -45,8 +45,8 @@ export function PreparationSystem() {
 export function LearningHours() {
   return <section className="home-hours-section" aria-labelledby="home-hours-title">
     <div className="page-wrap home-hours-layout">
-      <div><span className="eyebrow"><span />A COMMITTED LEARNING JOURNEY</span><h2 id="home-hours-title">300 Hours Dedicated to <em>Better Preparation.</em></h2><p>A planned learning journey combining lessons, practice, assessments and revision support across your 75-day programme.</p></div>
-      <div className="home-hours-metrics" aria-label="75 days and 300 hours"><div><strong>75</strong><span>DAYS</span></div><i aria-hidden="true" /><div><strong>300</strong><span>HOURS</span></div></div>
+      <div><span className="eyebrow"><span />A COMMITTED LEARNING JOURNEY</span><h2 id="home-hours-title">300 Hours Dedicated to <em>Better Preparation.</em></h2><p>A planned learning journey combining lessons, practice, assessments and revision support across your 55-day programme.</p></div>
+      <div className="home-hours-metrics" aria-label="55 days and 300 hours"><div><strong>55</strong><span>DAYS</span></div><i aria-hidden="true" /><div><strong>300</strong><span>HOURS</span></div></div>
     </div>
   </section>
 }
@@ -54,7 +54,7 @@ export function LearningHours() {
 const valueItems = [
   'Structured and comprehensive lectures', 'Subject-wise learning plan', 'Topic-wise practice and mock tests',
   'Study notes for revision', 'Regular assessments', 'Doubt-resolution support',
-  'Online, Hybrid and Offline options', 'A defined 75-day preparation journey',
+  'Online, Hybrid and Offline options', 'A defined 55-day preparation journey',
 ]
 
 export function ProgramValue() {

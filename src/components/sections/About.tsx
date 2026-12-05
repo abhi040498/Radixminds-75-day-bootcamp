@@ -10,7 +10,7 @@ const pillars = [
 export function About() {
   return <section className="about-section section-pad" id="about">
     <div className="page-wrap about-layout">
-      <div className="about-heading"><SectionHeading eyebrow="WHY 75 DAYS?" title="A clearer plan for the final stretch." intro="When board exams feel close, structure can help students decide what to learn, practise and revisit—one focused phase at a time." />
+      <div className="about-heading"><SectionHeading eyebrow="WHY 55 DAYS?" title="A clearer plan for the final stretch." intro="When board exams feel close, structure can help students decide what to learn, practise and revisit—one focused phase at a time." />
         <a className="text-link" href="/teaching-methodology">Our preparation philosophy <ArrowUpRight size={15} /></a>
       </div>
       <div className="pillars">{pillars.map(({ icon: Icon, n, title, text }) => <article className="pillar" key={n}><div className="pillar-top"><Icon size={20} strokeWidth={1.6} /><span>{n}</span></div><h3>{title}</h3><p>{text}</p></article>)}</div>

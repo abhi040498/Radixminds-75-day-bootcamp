@@ -1,11 +1,11 @@
 import { ArrowRight, CircleHelp } from 'lucide-react'
 
 const homeQuestions = [
-  ['Who can join the 75-day bootcamp?', 'The bootcamp offers separate preparation programmes for students in Class 10 and Class 12.'],
+  ['Who can join the 55-day bootcamp?', 'The bootcamp offers separate preparation programmes for students in Class 10 and Class 12.'],
   ['Is this suitable if my syllabus is unfinished?', 'The programme brings structured lessons, practice and revision into a defined preparation period. Ask the Radix Minds team whether the current batch plan fits your subjects and preparation needs; syllabus coverage follows the finalized teaching plan.'],
   ['Which subjects are covered in Class 10?', 'Mathematics, Science, Social Science and English.'],
   ['What are the Class 12 PCM and PCB options?', 'PCM includes Physics, Chemistry and Mathematics. PCB includes Physics, Chemistry and Biology. Choose one pathway.'],
-  ['How are the 75 days structured?', 'The preparation moves through three broad phases: Build, Master and Perform. The published programme timetable guides the actual subject sessions.'],
+  ['How are the 55 days structured?', 'The preparation moves through three broad phases: Build, Master and Perform. The published programme timetable guides the actual subject sessions.'],
   ['What does the 300-hour learning commitment include?', 'The 300 hours describe the guided learning journey across the programme, combining lessons, practice, assessments and revision support. No hour-by-hour allocation is stated here.'],
   ['Are Online, Hybrid and Offline academically identical?', 'Yes. All three modes follow the same academic structure, subjects, timetable, curriculum, faculty standards, materials, assessments, support and programme benefits. Only the method of participation differs.'],
   ['What is the weekly timetable?', 'Class 10 weekday sessions are 4:00–6:30 PM for Mathematics and Science on alternate days, and 6:30–8:00 PM for Social Science and English. Class 12 weekday sessions are 4:00–8:00 PM for Physics, Chemistry and the selected Mathematics or Biology pathway on alternate days. Sunday sessions for both run 10:00 AM–4:00 PM for practice, revision and doubt clearing. Exact weekday subject allocation follows the finalized faculty timetable.'],
@@ -16,7 +16,7 @@ const homeQuestions = [
 const programQuestions = [
   ['How do I know which program is right for me?', 'Choose the program for your current class. Class 10 covers Mathematics, Science, Social Science and English. Class 12 includes Physics and Chemistry, with a choice of Mathematics or Biology. Each program page explains the subjects and pathway in more detail.'],
   ['I am worried that I have fallen behind. Can I still join?', 'The bootcamp is designed to bring structure to a focused preparation period. It starts with assessment and planning, then moves through concept building, practice and mock tests. Speak with the team about your current preparation and the schedule before enrolling.'],
-  ['Will I know what to focus on during the 75 days?', 'The proposed roadmap sequences preparation into clear phases, from diagnostic planning to full-syllabus mock tests. The final academic schedule will follow the finalized faculty timetable.'],
+  ['Will I know what to focus on during the 55 days?', 'The proposed roadmap sequences preparation into clear phases, from diagnostic planning to full-syllabus mock tests. The final academic schedule will follow the finalized faculty timetable.'],
   ['How will the program help me practise for board exams?', 'Students work through topic-wise practice, subject-wise tests and full-syllabus mock tests. These are intended to help students become familiar with question formats, practise time management and identify areas to revisit.'],
   ['Will I receive notes and revision support?', 'Study notes and revision materials are included to support practice and review. The team will share details about how these materials are provided during enrolment.'],
   ['Who teaches the classes?', 'Classes are guided by experienced teachers. Faculty introductions and subject allocations will be shared by Radix Minds once the timetable is finalized; we do not publish unconfirmed profiles.'],

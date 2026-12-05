@@ -15,7 +15,7 @@
 
 ## Confirmed inputs versus configuration required
 
-**Confirmed:** Class 10 and Class 12 subject pathways, 75-day duration, INR 2,499 / INR 3,499 program fees, 80% promotional messaging, Bokaro location, the provided public contact channels.
+**Confirmed:** Class 10 and Class 12 subject pathways, 55-day duration, INR 2,499 / INR 3,499 program fees, 80% promotional messaging, Bokaro location, the provided public contact channels.
 
 **Must be configured before online enrolment:** Supabase project URL and server-only secret, the project public/publishable key for Auth, Razorpay test credentials and webhook secret, `STATUS_TOKEN_SECRET`, approved final terms and privacy copy, currently offered batch learning modes, active batch status, supported boards and languages. The website does not guess online/offline/hybrid availability.
 
